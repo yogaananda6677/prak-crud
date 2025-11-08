@@ -1,4 +1,5 @@
 @extends('layout.master')
 @section('content')
-    <h1>Ini adalah Laporan</h1>
+    <br>
+    <h3>Ini adalah laporan</h3>
 @endsection
